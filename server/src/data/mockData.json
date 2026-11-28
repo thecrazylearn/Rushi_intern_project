@@ -1,0 +1,23 @@
+{
+  "users": {
+    "amit.s": { "name": "Amit Sharma", "department": "Engineering", "email": "amit.s@company.example" },
+    "neha.r": { "name": "Neha Roy", "department": "Finance", "email": "neha.r@company.example" },
+    "rahul.m": { "name": "Rahul Mehta", "department": "Sales", "email": "rahul.m@company.example" },
+    "sana.k": { "name": "Sana Khan", "department": "HR", "email": "sana.k@company.example" },
+    "vikram.p": { "name": "Vikram Patel", "department": "Engineering", "email": "vikram.p@company.example" },
+    "divya.n": { "name": "Divya Nair", "department": "Marketing", "email": "divya.n@company.example" },
+    "arjun.t": { "name": "Arjun Tiwari", "department": "Operations", "email": "arjun.t@company.example" }
+  },
+  "initialTickets": [
+    {
+      "ticketId": "INC-1042",
+      "user": "rahul.m",
+      "category": "Email > Outlook",
+      "priority": "Medium",
+      "summary": "Outlook not syncing",
+      "status": "OPEN",
+      "createdAt": "2026-11-27T10:00:00.000Z",
+      "notes": "Raised yesterday, assigned to Service Desk."
+    }
+  ]
+}

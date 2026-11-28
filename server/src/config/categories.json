@@ -1,0 +1,62 @@
+{
+  "categories": [
+    {
+      "name": "Network > VPN",
+      "description": "VPN connection drops, connection errors, client issues",
+      "defaultPriority": "Medium",
+      "autoTicket": false
+    },
+    {
+      "name": "Account > Password",
+      "description": "Password resets, locked accounts, 2FA/MFA problems",
+      "defaultPriority": "High",
+      "autoTicket": false,
+      "requiresSelfService": true
+    },
+    {
+      "name": "Email > Outlook",
+      "description": "Outlook sync errors, mailbox storage full, send/receive issues",
+      "defaultPriority": "Medium",
+      "autoTicket": false
+    },
+    {
+      "name": "Software > New request",
+      "description": "Requests for new application licenses or software installation",
+      "defaultPriority": "Low",
+      "autoTicket": true
+    },
+    {
+      "name": "Device > Performance",
+      "description": "Slow laptop performance, high CPU/RAM usage, agent questions",
+      "defaultPriority": "Medium",
+      "autoTicket": false
+    },
+    {
+      "name": "Hardware > Damage",
+      "description": "Physical damage, screen flickering, coffee/water liquid spills",
+      "defaultPriority": "High",
+      "autoTicket": true,
+      "immediateAction": "Keep powered off if liquid involved"
+    },
+    {
+      "name": "Printing",
+      "description": "Floor printers, printer outages, configuration",
+      "defaultPriority": "Low",
+      "autoTicket": false
+    },
+    {
+      "name": "Collaboration > Teams",
+      "description": "Microsoft Teams audio, microphone, video, meeting problems",
+      "defaultPriority": "Medium",
+      "autoTicket": false
+    },
+    {
+      "name": "Other",
+      "description": "Unclassified or general inquiries",
+      "defaultPriority": "Low",
+      "autoTicket": false
+    }
+  ],
+  "priorities": ["Low", "Medium", "High", "P1"],
+  "outcomes": ["Answered", "Ticket raised", "Refused"]
+}
