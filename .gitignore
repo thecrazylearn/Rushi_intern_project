@@ -10,6 +10,10 @@ server/node_modules/
 server/.env
 client/.env
 
+# Internal Deep Dive (Candidate Study Guide)
+learn_this.md
+learn_this*.md
+
 # Build outputs
 dist/
 client/dist/
